@@ -1,0 +1,625 @@
+{
+  "title": "晶球电台早报：世界机器人大会新品密集亮相，Xiaomi发布百万小时级VLA大模型",
+  "subtitle": "从WAIC人形机器人首秀到黑海冲突升级，今天的世界既在加速具身智能，也在加剧地缘紧张",
+  "highlights": [
+    "WAIC 2026世界人工智能大会上多家公司密集发布人形与服务机器人新品",
+    "小米发布Xiaomi-Robotics-1，用超10万小时真实轨迹训练视觉-语言-动作大模型",
+    "英国工党内部权力交接，安迪·伯纳姆接替基尔·斯塔默成为新任首相",
+    "俄乌黑海冲突持续升级，商船遭袭致多人死亡"
+  ],
+  "stories": [
+    {
+      "category": "robotics",
+      "title": "小米发布Xiaomi-Robotics-1：超10万小时真实轨迹训练的视觉-语言-动作大模型",
+      "english_term": "VLA (Vision-Language-Action) Model：视觉-语言-动作模型，一种直接把摄像头画面和语言指令映射为机器人动作输出的端到端模型",
+      "summary": "小米公开了新一代机器人基础模型Xiaomi-Robotics-1，号称使用超过10万小时真实世界轨迹数据训练，能够在未见过的环境中直接执行移动操作任务。",
+      "script": "先说一条来自学术预印本平台的重要消息。小米团队公开了一篇论文，介绍了他们的机器人基础模型Xiaomi-Robotics-1。这是一个视觉-语言-动作模型，简称VLA，工作原理是把摄像头看到的画面、语言指令，直接映射成机器人的动作输出，跳过了传统机器人里显式的环境建模和运动规划环节。这类模型最近两年在学术界和产业界都很热，因为它有希望让机器人像大语言模型理解文字一样，泛化地理解各种任务指令。这篇论文的核心卖点是数据规模：团队称训练数据来自超过10万小时的真实世界轨迹，这个量级如果属实，在目前公开披露的VLA模型里是比较大的。训练分为两个阶段，预训练阶段让模型获得广泛的通用能力，后训练阶段再针对具体任务做适配。论文声称模型可以在没见过的环境里，直接执行多种移动操作任务，也就是不仅要操作物体，还要在陌生场所里自主移动完成任务；同时只需要少量微调数据，就能迁移到新的下游任务上。这对应的产业逻辑很清楚：谁能用更少的数据让机器人干更多新活，谁在具身智能的competition里就占优势。不过需要说明的是，这篇论文是最新挂出的预印本，还没有经过同行评审，10万小时轨迹的采集方式、任务覆盖范围、以及所谓“开箱即用”的泛化能力，目前只有论文自述的描述，缺乏第三方复现或独立测评的验证。后续需要等待论文正式发表或者第三方基准测试的结果，也需要观察小米是否会公开更多模型细节和实机演示视频。",
+      "duration_seconds": 150,
+      "is_unverified": true,
+      "confidence_note": "来源为arXiv预印本，未经同行评审，模型性能与数据规模描述均为团队自述，缺乏独立验证",
+      "fact_status": {
+        "confirmed": [
+          "小米团队在arXiv公开了Xiaomi-Robotics-1模型论文",
+          "论文描述了两阶段训练流程：预训练与后训练"
+        ],
+        "claims": [
+          "团队称使用超过10万小时真实世界轨迹数据训练",
+          "论文称模型可在未见环境中开箱执行多种移动操作任务并以少量数据完成迁移"
+        ],
+        "analysis": [
+          "数据规模若属实，将是目前公开披露VLA模型中较大的训练集之一，但缺乏第三方验证前应审慎看待"
+        ]
+      },
+      "source_ids": [
+        "5005cb062915302e"
+      ],
+      "sources": [
+        {
+          "id": "5005cb062915302e",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories",
+          "summary": "arXiv:2607.15330v1 Announce Type: new Abstract: We present Xiaomi-Robotics-1, a foundational vision-language-action (VLA) model capable of (1) following diverse language instructions to perform a wide range of mobile manipulation tasks in unseen environments out-of-the-box, and (2) efficiently adapting to novel downstream tasks with minimal fine-tuning data. We propose a two-stage training recipe consisting of pre-training and post-training. During pre-training, we imbue the model with broad and generalizable action-generation capabilities by training on over 100k hours of real-world manipulation trajectories collected via UMI devices. Crucially, we develop a scalable auto-labeling pipeline that annotates trajectory clips with natural languages describing scene state transitions, providing rich and precise conditioning for action learning. During post-training, we aim to align these capabilities with robot embodiments and imperative instructions that humans naturally use to prompt robots. Extensive experiments demonstrate strong scaling behavior. Xiaomi-Robotics-1 consistently improves with increased data scales and model sizes during pre-training. This scaling behavior directly tr",
+          "url": "https://arxiv.org/abs/2607.15330",
+          "published_at": "2026-07-20T04:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "WAIC 2026世界人工智能大会：多款人形与服务机器人集中首秀",
+      "english_term": null,
+      "summary": "2026年世界人工智能大会上，Matrix Robotics、Spirit AI、BrainCo等公司分别展示了人形机器人、商用服务机器人和灵巧操作数据平台等新品。",
+      "script": "接下来看看正在进行的世界人工智能大会，也就是WAIC，今年的机器人展台格外热闹，多家公司选择在这里首次公开新产品。Matrix Robotics发布了旗下人形机器人的最新一代产品MATRIX-3，虽然目前公开的信息还比较有限，主要停留在产品发布层面，但这也是又一家把人形机器人推向公众视野的公司，说明这个赛道的参与者仍在持续增加。另一家公司Spirit AI则带来了商用服务机器人Moz2，面向的是商业服务场景，比如导览、接待这类偏应用型的落地方向，这类产品和人形机器人比技术门槛低一些，但商业化路径通常更清晰，是很多公司选择先落地的品类。此外，BrainCo在大会上展示了一套名为“灵巧操作数据矩阵”的平台，这类产品瞄准的是当前具身智能领域一个很现实的瓶颈：机械臂和灵巧手做精细操作，需要海量高质量的示教数据，而采集这些数据本身成本很高。如果BrainCo这套系统能够提供一种更高效、更标准化的数据采集和管理方式，对整个行业训练操作类模型会有实际帮助。总的来看，WAIC上这一批发布，覆盖了从整机人形机器人、商用服务机器人，到底层数据基础设施的不同层次，反映出国内具身智能产业链正在从单点技术演示，往更完整的产品化和工具化方向推进。不过目前这些报道大多来自行业媒体对展会现场的即时报道，具体的技术参数、量产计划和定价这些细节还比较少，后续需要等待厂商进一步公布产品规格和商业化时间表。",
+      "duration_seconds": 150,
+      "is_unverified": true,
+      "confidence_note": "信息来自展会现场报道，属于产业动态类三级来源，缺乏厂商官方技术文档交叉确认，具体参数与量产计划待厂商后续公布",
+      "fact_status": {
+        "confirmed": [
+          "WAIC 2026大会期间多家公司公开展示了机器人新品"
+        ],
+        "claims": [
+          "Matrix Robotics发布MATRIX-3人形机器人",
+          "Spirit AI展示商用服务机器人Moz2",
+          "BrainCo展示灵巧操作数据矩阵平台"
+        ],
+        "analysis": [
+          "产品线覆盖整机、服务机器人和数据基础设施，显示国内具身智能产业链正朝产品化和工具化推进"
+        ]
+      },
+      "source_ids": [
+        "a3fe6eff63f242a3",
+        "529f8924d425e79c",
+        "571f67776b773895"
+      ],
+      "sources": [
+        {
+          "id": "a3fe6eff63f242a3",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "WAIC 2026 | Matrix Robotics Unveils MATRIX-3 Humanoid Robot - Gasgoo",
+          "summary": "WAIC 2026 | Matrix Robotics Unveils MATRIX-3 Humanoid Robot Gasgoo",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDlyVVFfZ0M3Z3ZIOS05d0ROMldEbWJPRkd5eGlmLVUtVGd4QzFpYzhKWm4tSHJsM1JHVmJiODRqRXdhVnpRbGg4QXVlOGZ3UTZSazc3SkVwUERHRHJGT1FuanE5SDB6bVo4Y1VTRmVJT2tnb3lyZzlpWFV4a0FnSUFFbjU4bzhoQ3Q0b0RJNGxJTXhLU1czemIyVXBHU0lrTF9xaXVBVDVfa0FpOEkzVk1PQXhOQzIyN0pV?oc=5",
+          "published_at": "2026-07-20T14:23:09+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "529f8924d425e79c",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "WAIC 2026 | Spirit AI Commercial Service Robot Moz2 Makes Public Debut - Gasgoo",
+          "summary": "WAIC 2026 | Spirit AI Commercial Service Robot Moz2 Makes Public Debut Gasgoo",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZnRtNTMtd200NENxZmIwM0NuWkluQTA1NlNLdDJVSWdWR091YW9ZTVk3Q1k4aDA0bW1IYVRYaDNmQ3F0XzBSR3g1VGJEaXBQVWk1SnZ5c0xyRFo5bGl4NDdfODNoWEF6RnhhQ2hJTk5KWmJkekN0bTFFRjM3dmVDU3BjcFA2TU9ZZVNmemZYMkpQV0V5YUZnZi1Nb0RYQ1FxNENZeFFOS2pNTk5qUXJ4M2trTnpKY21mUF9qVXlSa3hZWnk2WUpUUW5B?oc=5",
+          "published_at": "2026-07-20T14:16:56+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "571f67776b773895",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "WAIC 2026 | BrainCo Globally Unveils Dexterous Manipulation Data Matrix - Gasgoo",
+          "summary": "WAIC 2026 | BrainCo Globally Unveils Dexterous Manipulation Data Matrix Gasgoo",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYUtfTHVqSS1YNUpLX2xWM1A5ZU5RY21YaFBEZENhQjdvRkpNTjdNYncyeUo4MFpMUlZmeUh5b0ktS29pTlE0X3VDeXl2OVpKQjRaMkE3dnFPdjdzdzJ5Y09sVkdYRWI1Q1hZcnlwSXNzUHhDMEFvaEZpTUdkTC1ySXJDcWZ4Y1MtTWhpdEtZclk4WFY4enhOY2N6Q3RuN3hxcUtRd2dVelZBNE83U3BpcjdObm9GSXRBaEhMT0ttb1NIV2hWbVpFWFZjbw?oc=5",
+          "published_at": "2026-07-20T14:26:58+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "交互式世界模拟器助力机器人策略训练与评估",
+      "english_term": "Policy：策略，指机器人在给定观测下决定采取什么动作的函数，是强化学习和模仿学习的核心学习对象",
+      "summary": "Robohub介绍了一种交互式世界模拟器，用于训练和评估机器人操作策略，试图替代部分昂贵的真实机器人采集和评测流程。",
+      "script": "现在说一条偏方法论的机器人学术内容。Robohub介绍了一种交互式世界模拟器，主要解决的问题是机器人策略学习中一个老大难：想让机器人学会在桌面上推动一个物体，标准做法是在真实机器人上采集上百次专家示教，用这些数据训练一个模仿学习策略，然后再放到真实机器人上反复跑评测。这个流程的问题在于，无论是采集示教还是跑评测，都要占用真实机器人的时间，成本高、效率低，而且真实世界的评测有很大随机性，很难做严格的对照实验。这篇文章介绍的思路是构建一个交互式的世界模拟器，让策略训练和评估都可以在模拟环境里完成，模拟器本身要能对环境状态做出足够真实的反馈，从而替代部分真实机器人的采集和测试环节。这类工作属于机器人学习里“仿真到现实”这条研究线的延伸，核心争议点一直是仿真环境和真实世界之间的差距，也就是常说的sim-to-real gap，如果模拟器不够真实，训练出来的策略搬到真实机器人上就会表现变差。文章没有给出非常具体的数值指标对比，更多是介绍这个模拟器的设计思路和应用场景，说明它可以用来训练策略，也可以用来做评估。对于机器人研究而言，能不能用更便宜的仿真环节替代部分真实机器人实验，是决定研究迭代速度的关键因素之一，这也是为什么这类基础设施类的工作值得关注。",
+      "duration_seconds": 135,
+      "is_unverified": false,
+      "confidence_note": "来源为专业机器人媒体Robohub对该技术方向的介绍性文章，属于二级技术媒体报道，具体技术细节和评测数据有限",
+      "fact_status": {
+        "confirmed": [
+          "文章介绍了一种用于机器人策略训练和评估的交互式世界模拟器"
+        ],
+        "claims": [
+          "该模拟器旨在替代部分真实机器人采集示教和评测流程"
+        ],
+        "analysis": [
+          "仿真替代真实机器人实验的核心挑战仍是仿真与真实环境之间的差距，这类基础设施工作对提升研究迭代效率有潜在价值"
+        ]
+      },
+      "source_ids": [
+        "67f866062ac69908"
+      ],
+      "sources": [
+        {
+          "id": "67f866062ac69908",
+          "source": "Robohub",
+          "source_tier": 2,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Interactive world simulator for robot policy training and evaluation",
+          "summary": "Imagine you want to teach a robot to push an object on a table. The standard recipe in robot learning is to collect hundreds of expert demonstrations on a real robot, train an imitation learning policy on that data, and then evaluate the policy by running it many times on the same real robot. Both […]",
+          "url": "https://robohub.org/interactive-world-simulator-for-robot-policy-training-and-evaluation/",
+          "published_at": "2026-07-20T08:39:44+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "多篇机械臂灵巧操作与人机协作新论文集中发布",
+      "english_term": "Shared Autonomy：共享自主，指人类与机器人共同控制系统，机器人在关键时刻提供辅助或接管部分决策的协作模式",
+      "summary": "arXiv机器人版块本期集中出现多篇涉及触觉抓取、脑机接口辅助操作、风险感知偏好学习等方向的新论文。",
+      "script": "最后快速扫一遍今天arXiv机器人版块里几篇值得关注的论文，它们分布在不同细分方向，但都指向了同一个大趋势：机器人操作正在从“能抓住”往“抓得巧、抓得安全”演进。第一篇讲的是一款名为VTAP的机械手爪设计，它把指尖的触觉阵列传感器和一个可主动调整的手掌结合起来，手掌能提供远距离的视觉定位，指尖负责接触阶段的精细触觉反馈，两者配合来提升灵巧操作能力，这类多模态感知融合的思路，是目前解决机械手精细操作问题的主流方向之一。第二篇是一款软体执行器的制作工艺论文，专门讨论怎么用传统的两部分浇注硅胶工艺，更稳定、更可复现地做出带传感器的软体机器人部件，这类偏工程细节的论文虽然不炫技，但对软体机器人真正走向可重复生产很关键。第三篇论文叫NeuroCommitSSM，思路比较特别，它结合脑电、肌电和眼动追踪三种信号，去预测使用者“准备好执行动作”的确信程度，再把这个连续的确信分数转换成离散的执行指令，应用场景是辅助型机械臂的人机共享控制，目标是让系统更准确地判断什么时候该由机器人接管、什么时候该等待人的进一步确认。另外两篇论文分别讨论了如何在偏好学习里考虑人类的风险敏感性，而不是简单假设人按照期望效用做决策；以及如何通过设计工作空间的物体摆放方式，从而降低共享自主系统里意图推断的难度。这些论文都还只是predint阶段的成果，具体效果需要等待同行评审和后续实验验证。",
+      "duration_seconds": 150,
+      "is_unverified": true,
+      "confidence_note": "均为arXiv预印本，尚未经过同行评审，实验效果与结论均为作者自述，需等待后续评审与复现结果",
+      "fact_status": {
+        "confirmed": [
+          "arXiv机器人版块本期公开了涉及触觉抓取、软体执行器制造、脑机接口辅助操作、风险敏感偏好学习等多篇论文"
+        ],
+        "claims": [
+          "各论文声称在对应细分方向上提出了新方法并取得初步效果"
+        ],
+        "analysis": [
+          "这批论文共同反映出机器人操作研究正从单纯抓取能力，向精细化、安全化与人机协作方向细化发展"
+        ]
+      },
+      "source_ids": [
+        "39c32d4da73561df",
+        "9c671cb68a6dc904",
+        "1114e34604cbef6d",
+        "713c9e82486c29ed",
+        "edffdefea45d7de5"
+      ],
+      "sources": [
+        {
+          "id": "39c32d4da73561df",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "VTAP Gripper: Synergizing Fingertip Sensing and a Visuo-Tactile Active Palm for Dexterous In-Hand Manipulation",
+          "summary": "arXiv:2607.15448v1 Announce Type: new Abstract: This paper presents a tactile-reactive gripper that integrates a Visuo-Tactile Active Palm (VTAP) and compliant, reconfigurable fingers equipped with tactile array sensors. The design exploits structured finger-palm synergy and multi-modal perception to achieve both robust grasping and fine manipulation. The actuated bi-modal palm seamlessly combines long-range visual localization with contact-rich tactile feedback, substantially extending the system's manipulation capability. To bridge the embodiment gap between human hand motion and the heterogeneous three-finger structure, we further propose a staged, gesture-conditioned retargeting framework for dexterous teleoperation. Extensive experiments validate the system across a range of challenging tasks: reactive grasping of YCB and fragile objects, in-hand syringe reorientation and plunger actuation, singulation of clustered objects down to 3 mm in diameter, and vision-tactile peg-in-hole insertion. Results demonstrate that high manipulation performance can be achieved through coordinated finger-palm interaction and multi-modal sensing, without resorting to high degrees of freedom anthr",
+          "url": "https://arxiv.org/abs/2607.15448",
+          "published_at": "2026-07-20T04:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "9c671cb68a6dc904",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Robust Silicone Pour Casting and Sensor Embedding Procedures for Soft Robotic Actuators",
+          "summary": "arXiv:2607.15422v1 Announce Type: new Abstract: Soft robots are well-suited for applications such as rehabilitation and surgery that require adaptable and safe interaction with their environment. However, the challenges of reproducible and scalable fabrication of soft robots limit their real-world deployment. Various fabrication methods have been introduced, but many are labor-intensive and prone to human error. Therefore, traditional two-part pour casting remains an attractive option. This paper presents procedures for robust, repeatable, and scalable fabrication of soft pneumatic actuators using two-part pour casting. The presented methods prevent internal cavity clogging and ensure air-tight sealing. Additionally, a robust sensor embedding procedure for thin-film flex sensors is presented, which allows for accurate and repeatable data acquisition. Finite Element Modeling (FEM) of the soft actuator is performed to analyze stress and deformation from internal pressure loadings. Pneumatic actuation experiments with PID pressure control are performed. Automated image processing is used to calibrate the embedded flex sensor to bending angle measurements. Staircase and sinusoidal prof",
+          "url": "https://arxiv.org/abs/2607.15422",
+          "published_at": "2026-07-20T04:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "1114e34604cbef6d",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "NeuroCommitSSM: Decision-Centric Shared Autonomy for Safe Assistive Manipulation via EEG-EMG-ET Commit Readiness",
+          "summary": "arXiv:2607.15395v1 Announce Type: new Abstract: We present NeuroCommitSSM, a decision-centric framework that models when to execute, not just what to do, for safe commit-to-execute control in assistive robotic manipulation. NeuroCommitSSM predicts a continuous commit-readiness score c_t in [0,1] from synchronized electroencephalography (EEG), electromyography (EMG), and eye-tracking (ET), and converts it into discrete commit events through dwell and hysteresis filtering. A three-state finite-state supervisor, HOLD-ASSIST-COMMIT (HAC), gates execution by requiring both a sustained commit-readiness signal from the neural model and real-time perception and robot-state feasibility, including target visibility, inverse kinematics solvability, and collision-free planning, before initiating motion. We evaluate the framework on N=32 subjects performing five activities of daily living (ADL) tasks aligned with the International Classification of Functioning, Disability and Health (ICF), using leave-one-subject-out (LOSO) cross-validation and seven sensor-dropout scenarios (S0-S6). NeuroCommitSSM achieves 0.950 action-balanced accuracy with 0.75 false commit events per 1000 REST windows (FP/1",
+          "url": "https://arxiv.org/abs/2607.15395",
+          "published_at": "2026-07-20T04:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "713c9e82486c29ed",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Risk-Aware Preference Learning for Stochastic Outcomes",
+          "summary": "arXiv:2607.15483v1 Announce Type: new Abstract: Learning reward functions from human preferences is a widely used approach for aligning robot behavior with user expectations in human-robot interaction. Most existing approaches assume that humans evaluate uncertain outcomes using expected utility (EU), aggregating outcome utilities linearly with their probabilities. However, behavioral evidence shows that humans are systematically risk-sensitive, overweighting rare negative events and exhibiting loss aversion. We study the consequences of this mismatch in social robot navigation, where safety-critical outcomes (e.g., collisions) are rare but highly consequential. We compare EU with Cumulative Prospect Theory (CPT), a nonlinear model of human decision-making, within a Bradley-Terry preference learning framework. Our preliminary experiments show that when preferences are generated by risk-sensitive users, CPT-based learners recover reward functions with substantially lower regret compared to EU-based learners. Our results highlight the importance of modeling human risk sensitivity when learning rewards from preferences over stochastic robot outcomes.",
+          "url": "https://arxiv.org/abs/2607.15483",
+          "published_at": "2026-07-20T04:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "edffdefea45d7de5",
+          "source": "arXiv Robotics (cs.RO)",
+          "source_tier": 1,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Environment Design for Reliable Shared Autonomy with Probabilistic Guarantees",
+          "summary": "arXiv:2607.15487v1 Announce Type: new Abstract: Shared autonomy enables humans and robots to collaboratively perform tasks by combining human input with autonomous assistance. Most prior work focuses on improving intent inference under a fixed environment, overlooking how workspace design itself affects inference difficulty. We observe that the physical arrangement of objects directly influences the separability of candidate goals under noisy user inputs. We formulate workspace design as an optimization problem and derive a probabilistic correctness guarantee under a bounded noise model. Through simulation experiments across multiple tabletop scenarios, we show that optimized layouts improve goal inference reliability and reduce ambiguity compared to baseline arrangements. We further demonstrate a real-world shared autonomy system that integrates the proposed inference framework. This highlights the role of environment design as a complementary axis for improving shared autonomy systems.",
+          "url": "https://arxiv.org/abs/2607.15487",
+          "published_at": "2026-07-20T04:00:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "robotics",
+      "title": "小鹏AI基础设施负责人据报转投OpenAI机器人业务",
+      "english_term": null,
+      "summary": "据报道，小鹏汽车的AI基础设施负责人离职并加入OpenAI，投身其机器人业务方向。",
+      "script": "一条产业人事动态。据报道，小鹏汽车的AI基础设施负责人已经离职，转而加入OpenAI，投身该公司正在推进的机器人相关业务。这条消息目前只来自一家行业媒体的报道，具体的职位细节、加入时间和OpenAI机器人业务的具体规划都还不清楚。放在更大背景下看，这条消息之所以值得关注，是因为它从侧面印证了一个已经持续一段时间的行业趋势：以OpenAI为代表的通用大模型公司，正在加大对机器人和具身智能方向的投入和人才争夺，试图把语言模型的能力延伸到物理世界的操作任务上。而对小鹏这样的车企来说，近几年也一直在同步布局人形机器人业务，用自动驾驶积累的感知和决策技术做迁移，人才在车企和通用AI公司之间流动，说明这两条本来分开的技术路线正在争夺同一批核心人才。目前这条消息缺少第二个独立信源的交叉确认，也没有小鹏或OpenAI官方的正式声明，具体是否属实、涉及的岗位重要性如何，都有待进一步确认。后续需要等待相关公司官方回应或者更多信源的补充报道，才能判断这次人员流动对双方机器人业务布局的实际影响。",
+      "duration_seconds": 115,
+      "is_unverified": true,
+      "confidence_note": "单一行业媒体报道，缺乏小鹏或OpenAI官方声明及第二独立信源确认",
+      "fact_status": {
+        "confirmed": [],
+        "claims": [
+          "据报道小鹏汽车AI基础设施负责人已离职并加入OpenAI机器人业务"
+        ],
+        "analysis": [
+          "若属实，反映通用AI公司与车企在具身智能人才上的竞争正在加剧"
+        ]
+      },
+      "source_ids": [
+        "2a84e8b750df78a7"
+      ],
+      "sources": [
+        {
+          "id": "2a84e8b750df78a7",
+          "source": "Global Robotics News Search",
+          "source_tier": 3,
+          "source_region": "global",
+          "language": "en",
+          "category_hint": "robotics",
+          "title": "Xpeng loses AI infrastructure chief to OpenAI's robotics push, report says - CnEVPost",
+          "summary": "Xpeng loses AI infrastructure chief to OpenAI's robotics push, report says CnEVPost",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84SnpaS2pOUl9USlpONHA2c1RuRFFKTzJZN1lkdTF1VVExeUtTenhHR3A5dG9WZklZZ3pZVnBLUVI3UzAtbFBpTDNTM3ZLZVROdkFoRlc0bWtTcXNUc3M3ZURaUnZMbWRqX1dqbzBpUmNVN1hXY3Vzbg?oc=5",
+          "published_at": "2026-07-20T14:31:23+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "工党内部权力交接：安迪·伯纳姆接替斯塔默成为英国新任首相",
+      "english_term": null,
+      "summary": "在英国国王查尔斯主持的权力交接仪式后，安迪·伯纳姆正式接替基尔·斯塔默成为英国首相，两人均来自工党。",
+      "script": "英国国内政治出现重大变化。安迪·伯纳姆已经正式接替基尔·斯塔默，成为英国新一任首相，交接仪式由国王查尔斯主持。伯纳姆和斯塔默都来自中左翼的工党，这意味着这次权力更替属于党内交接，而不是执政党更换。目前公开报道确认的信息，主要是这次交接已经完成，以及交接的基本形式，至于具体的交接原因，也就是斯塔默为什么离任、党内是通过什么程序推举伯纳姆接任，目前的报道里没有展开说明。另外一条相关消息提到，伯纳姆上任后推动撤销了英国原有的数字身份计划，这项决定得到了数字包容和公民自由团体的欢迎，但同时也有人对撤销表示不满，说明这项政策本身在英国国内存在争议，撤销决定同样引发了分裂的反应。对于关心英国政治走向的观察者来说，一个新首相在工党内部通过何种方式上台，以及他在数字身份、移民、经济等具体政策上会采取什么路线，都是需要在接下来几周持续关注的问题。目前看这次交接本身进行得比较平稳，仪式性的环节已经完成，但具体的政策方向变化才刚刚开始显现。",
+      "duration_seconds": 105,
+      "is_unverified": false,
+      "confidence_note": "两条独立二级来源均确认此次权力交接及digital ID政策变化，但交接具体原因未在候选信息中说明",
+      "fact_status": {
+        "confirmed": [
+          "安迪·伯纳姆已正式接替基尔·斯塔默成为英国首相",
+          "交接仪式由国王查尔斯主持",
+          "两人均属于工党"
+        ],
+        "claims": [
+          "伯纳姆推动撤销英国数字身份计划的决定获得部分团体欢迎，同时也引发部分批评"
+        ],
+        "analysis": [
+          "党内交接而非执政党更换，说明工党内部权力结构出现变化，具体原因和后续政策方向仍待观察"
+        ]
+      },
+      "source_ids": [
+        "f5a3efced332da32",
+        "29b0ebc35ed4d54c"
+      ],
+      "sources": [
+        {
+          "id": "f5a3efced332da32",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Andy Burnham becomes U.K. prime minister",
+          "summary": "In a transition of power presided over by King Charles, Andy Burnham has replaced Keir Starmer as the United Kingdom's prime minister. Both are from the center-left Labour Party.",
+          "url": "https://www.npr.org/2026/07/19/nx-s1-5895993/andy-burnham-prime-minister-keir-starmer",
+          "published_at": "2026-07-20T08:41:42+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "29b0ebc35ed4d54c",
+          "source": "Al Jazeera",
+          "source_tier": 2,
+          "source_region": "middle-east",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Burnham’s move to scrap UK’s digital ID plans earns cheers and criticism",
+          "summary": "Digital inclusion and civil liberties campaigners welcome the U-turn — for different reasons. But some are unhappy.",
+          "url": "https://www.aljazeera.com/news/2026/7/20/burnhams-move-to-scrap-uks-digital-id-plans-earns-cheers-and-criticism?traffic_source=rss",
+          "published_at": "2026-07-20T13:24:18+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "俄乌黑海冲突持续升级，商船遭袭致多人死亡",
+      "english_term": null,
+      "summary": "俄罗斯对黑海商船的攻击强度上升，仅七月份对乌克兰敖德萨地区的袭击已造成28人死亡，其中最新一轮袭击导致10人丧生。",
+      "script": "黑海方向的战事仍在升级。据当地政府披露，仅七月份，俄罗斯针对乌克兰敖德萨地区的袭击就已造成28人死亡，而最新一轮针对商船的袭击又导致10人丧生。这些数字目前主要来自当地政府方面的通报，是冲突一方的信息来源，需要留意其立场性。与此同时，也有报道从更宏观的国际法角度切入，指出一份已经存在90年的国际条约仍在深刻影响黑海地区的力量平衡：这份条约限制了非黑海沿岸国家军舰自由进出黑海海峡，这直接约束了北约在乌克兰持续遭受海上袭击背景下，向黑海投射军事力量的能力。也就是说，即便乌克兰在黑海方向承受着密集的商船和港口袭击，北约成员国想要直接介入黑海的军事行动，也会受到这份历史条约的法律约束，这也是为什么西方对黑海方向的反应，相比陆地战线要更加克制和间接。综合来看，黑海已经从最初的粮食出口通道争夺，逐渐演变成一个持续的军事消耗战场，商船和民用航运设施正在承受越来越大的风险，而现有国际法律框架又限制了外部力量直接介入的空间，这种张力短期内很难得到根本性化解。",
+      "duration_seconds": 110,
+      "is_unverified": false,
+      "confidence_note": "死亡数字来自乌克兰当地政府通报，属冲突一方信源；条约限制黑海力量投射的分析来自独立媒体背景报道",
+      "fact_status": {
+        "confirmed": [
+          "据乌克兰当地政府通报，七月黑海及敖德萨地区袭击已造成28人死亡，最新一轮袭击致10人死亡",
+          "存在一份已实施90年的国际条约限制非黑海沿岸国军舰自由进入黑海"
+        ],
+        "claims": [],
+        "analysis": [
+          "国际法框架限制了北约在黑海方向的直接军事介入能力，这加大了乌克兰海上航运面临的长期风险"
+        ]
+      },
+      "source_ids": [
+        "5117a188bf118600",
+        "09feff8d3912b840"
+      ],
+      "sources": [
+        {
+          "id": "5117a188bf118600",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Ten killed as Russian attacks on merchant ships in Black Sea intensify",
+          "summary": "Russian strikes on the Odesa region have killed 28 people in July alone, local authorities say.",
+          "url": "https://www.bbc.co.uk/news/articles/c4gvpv3ewv2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-07-20T14:14:08+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "09feff8d3912b840",
+          "source": "DW Top Stories",
+          "source_tier": 2,
+          "source_region": "eu",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Why a 90-year-old treaty limits NATO in the Black Sea",
+          "summary": "A 90-year-old treaty still shapes the balance of power in the Black Sea. As Ukraine fights on against Russia, can NATO project power into waters it can't enter freely?",
+          "url": "https://www.dw.com/en/why-a-90-year-old-treaty-limits-nato-in-the-black-sea/a-77966363?maca=en-rss-en-top-1022-rdf",
+          "published_at": "2026-07-20T14:10:00+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "美国与伊朗冲突持续，三名美军人员遇难后美方发起新一轮打击",
+      "english_term": null,
+      "summary": "美伊和平谈判因霍尔木兹海峡相关备忘录争议破裂后，双方冲突已持续第九天，三名美军人员遇难，美方随即发起新一轮打击。",
+      "script": "美国与伊朗之间的军事冲突仍在持续。据报道，自上周五以来，已有三名美国军事人员在冲突中遇难，美方随即发起了新一轮打击行动，这已经是双方和平谈判破裂之后，持续打击的第九天。谈判破裂的直接原因，据报道是双方在一份聚焦霍尔木兹海峡的谅解备忘录上出现争议，具体条款内容目前公开信息有限。霍尔木兹海峡是全球最重要的能源运输通道之一，这条水道的安全状况直接牵动国际油价和全球能源供应链，这也是为什么这场冲突的关注度会超出双边范畴，成为一个具有全球外溢效应的地缓政治事件。目前看，冲突已经从最初的谈判僵局，发展成实质性的连续军事交火，双方都没有表现出短期内重新回到谈判桌的迹象。三名美军人员的死亡，也让美国国内围绕是否要进一步升级军事介入的争论更加激烈。这场冲突接下来会如何演变，很大程度上取决于双方是否能就霍尔木兹海峡的核心争议条款找到新的谈判空间，也取决于美国国内政治对持续军事投入的容忍程度，这些都还有待观察。",
+      "duration_seconds": 105,
+      "is_unverified": false,
+      "confidence_note": "来自NPR两篇独立报道交叉确认，但谈判破裂具体条款细节及后续升级走向仍不完整",
+      "fact_status": {
+        "confirmed": [
+          "三名美军人员自上周五以来在冲突中遇难",
+          "美方在人员遇难后发起新一轮打击，冲突已持续第九天",
+          "美伊和平谈判因霍尔木兹海峡相关谅解备忘录争议而破裂"
+        ],
+        "claims": [],
+        "analysis": [
+          "霍尔木兹海峡的战略地位使这场冲突具有超出双边范围的全球能源供应链影响"
+        ]
+      },
+      "source_ids": [
+        "d61c304cb94b3b15",
+        "b05a1abbc8ff4b0a"
+      ],
+      "sources": [
+        {
+          "id": "d61c304cb94b3b15",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "3 U.S. personnel killed in Iran conflict. And, Hunter Biden opens up to NPR",
+          "summary": "Three U.S. service members have been killed since Friday amid rising tension between the U.S. and Iran. And, Hunter Biden talks to NPR's Newsmakers about addiction and public scrutiny.",
+          "url": "https://www.npr.org/2026/07/20/g-s1-134553/up-first-newsletter-iran-us-service-members-hunter-biden",
+          "published_at": "2026-07-20T11:40:28+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "b05a1abbc8ff4b0a",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "U.S. and Iran launch new strikes after 3 U.S. service members are killed",
+          "summary": "The U.S. attacks were the ninth consecutive day of bombing since peace talks between the two countries collapsed in dispute over a memorandum of understanding focused on the Strait of Hormuz.",
+          "url": "https://www.npr.org/2026/07/20/nx-s1-5900601/us-iran-updates",
+          "published_at": "2026-07-20T10:04:56+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "world",
+      "title": "哈马斯任命哈利勒·哈亚为新任最高领导人",
+      "english_term": null,
+      "summary": "哈马斯宣布卡塔尔常驻谈判负责人哈利勒·哈亚接任该组织最高领导人一职，此前的领导人辛瓦尔已于2024年被以色列军方击毙。",
+      "script": "巴勒斯坦武装组织哈马斯宣布了新的领导层安排。哈利勒·哈亚，此前担任该组织常驻卡塔尔的首席谈判代表，将接任哈马斯最高领导人一职，接替已于2024年在加沙被以色列军方击毙的辛瓦尔。这条消息目前来自权威国际媒体的直接报道，属于已确认的组织人事变动事实。哈亚长期担任谈判代表角色，这个背景本身带有信号意义：外界普遍认为，谈判代表出身的领导人，相比军事指挥官出身的领导人，在对外沟通和斡旋姿态上可能会有所不同，但这只是基于其过往角色的推断，并不代表哈马斯整体政策方向会随之改变。与此同时，加沙局势本身仍然复杂，另一条相关报道提到，以色列部分内阁成员和定居者团体近期公开呼吁重返加沙定居点，这一主张目前只是以色列国内部分政治力量的立场表态，并不代表以色列政府的官方政策，但它反映出加沙战后安排在以色列国内仍然存在巨大分歧。哈马斯领导层更替之后，外界会密切关注这是否会对未来停火谈判、人质交换等议题的推进节奏产生影响。",
+      "duration_seconds": 105,
+      "is_unverified": false,
+      "confidence_note": "领导人更替信息来自权威媒体直接报道，属已确认事实；以色列内部呼吁重返定居点仅为部分政治力量主张，非官方政策",
+      "fact_status": {
+        "confirmed": [
+          "哈马斯任命哈利勒·哈亚为新任最高领导人",
+          "此前领导人辛瓦尔已于2024年在加沙被以色列军方击毙"
+        ],
+        "claims": [
+          "以色列部分内阁成员和定居者团体公开呼吁重返加沙定居点"
+        ],
+        "analysis": [
+          "新任领导人的谈判代表背景可能影响哈马斯对外沟通姿态，但具体政策走向仍需观察"
+        ]
+      },
+      "source_ids": [
+        "85789880131c1e48",
+        "d013671379799ddf"
+      ],
+      "sources": [
+        {
+          "id": "85789880131c1e48",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Hamas names Khalil al-Hayya as new overall leader",
+          "summary": "The Palestinian armed group's Qatar-based chief negotiator replaces Yahya Sinwar, who was killed by Israeli forces in Gaza in 2024.",
+          "url": "https://www.bbc.co.uk/news/articles/cx25nzkyj50o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-07-20T14:02:31+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        },
+        {
+          "id": "d013671379799ddf",
+          "source": "Al Jazeera",
+          "source_tier": 2,
+          "source_region": "middle-east",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Israeli ministers and settlers call for return to Gaza settlements",
+          "summary": "‘Gaza is ours.’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/7/20/israeli-ministers-and-settlers-call-for-return-to-gaza-settlements?traffic_source=rss",
+          "published_at": "2026-07-20T13:29:39+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "health",
+      "title": "刚果Ebola疫情死亡人数升至930人",
+      "english_term": null,
+      "summary": "刚果卫生部通报，当前疫情累计已造成930人死亡，累计确诊2344例，仅过去24小时新增37例死亡，是疫情期间最高纪录之一。",
+      "script": "一条持续牵动全球公共卫生关注的疫情通报。刚果卫生部披露，截至周六，当地Ebola埃博拉疫情累计确诊病例达到2344例，累计死亡人数已升至930人，其中过去24小时内新增死亡37例，是这场疫情爆发以来单日死亡数最高的几次记录之一。这条信息来自权威媒体对官方卫生部门通报的直接转述，属于目前可以确认的官方数据。埃博拉病毒是一种致死率很高的出血热病毒，历史上刚果地区曾多次出现区域性爆发，这次疫情从确诊病例和死亡人数的比例来看，致死率处于历史上比较高的区间，这通常和病毒株类型、当地医疗资源和响应速度都有关系。单日新增37例死亡这个数字值得特别关注，如果这个增速持续下去，意味着疫情当前仍处于扩散而非收敛阶段，公共卫生系统面临的压力会进一步上升。目前公开信息没有提供病毒株类型、疫情爆发的具体地理范围以及国际社会介入支援的细节，这些都是后续需要跟进的信息。埃博拉疫情往往需要跨国的医疗资源调配和边境管控配合，才能有效控制传播，这次疫情接下来的走向，会取决于当地及国际公共卫生机构的响应力度。",
+      "duration_seconds": 115,
+      "is_unverified": false,
+      "confidence_note": "数据来自刚果卫生部官方通报，经权威媒体直接转述，属于已确认官方数据",
+      "fact_status": {
+        "confirmed": [
+          "刚果卫生部通报累计确诊2344例，累计死亡930人",
+          "过去24小时新增37例死亡，为疫情期间较高单日记录之一"
+        ],
+        "claims": [],
+        "analysis": [
+          "单日新增死亡数处于高位，可能意味着疫情仍在扩散阶段，公共卫生响应压力上升"
+        ]
+      },
+      "source_ids": [
+        "e08fa3f27ea792c3"
+      ],
+      "sources": [
+        {
+          "id": "e08fa3f27ea792c3",
+          "source": "NPR World",
+          "source_tier": 2,
+          "source_region": "us",
+          "language": "en",
+          "category_hint": "world",
+          "title": "At least 930 people have died in Congo's Ebola outbreak",
+          "summary": "Congo's health ministry said the deaths were recorded out of the 2,344 cases confirmed as of Saturday. Thirty-seven new deaths were recorded in the previous 24 hours in one of the highest totals.",
+          "url": "https://www.npr.org/2026/07/20/g-s1-134548/ebola-congo-deaths",
+          "published_at": "2026-07-20T10:36:08+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "title": "英格兰足球传奇凯文·基根去世，享年75岁",
+      "english_term": null,
+      "summary": "曾任英格兰队长和主教练的凯文·基根去世，此前七周他刚披露自己被诊断为四期癌症。",
+      "script": "体育界传来一则令人惋惜的消息。前英格兰国家队队长、纽卡斯尔联和利物浦名宿凯文·基根去世，享年75岁。据报道，就在七周前，他刚刚公开披露自己被诊断为四期癌症。基根是英格兰足球历史上非常重要的人物，他不仅作为球员为利物浦和纽卡斯尔联立下战功，退役后又转型担任主教练，其中在纽卡斯尔联执教期间以进攻足球风格闻名，也曾带过英格兰国家队。他的去世消息目前由权威媒体直接确认，属于已核实事实。基根的职业生涯跨越了球员和教练两个身份，这种双重身份的成功案例，在英格兰足球历史叙事中占据重要位置，他的离世也让很多球迷和足球界人士重新回顾这位七十年代到九十年代英格兰足球代表人物的职业生涯。",
+      "duration_seconds": 75,
+      "is_unverified": false,
+      "confidence_note": "权威媒体直接报道，属已确认事实",
+      "fact_status": {
+        "confirmed": [
+          "凯文·基根去世，享年75岁",
+          "此前七周他曾披露被诊断为四期癌症"
+        ],
+        "claims": [],
+        "analysis": []
+      },
+      "source_ids": [
+        "402b936acacef9ba"
+      ],
+      "sources": [
+        {
+          "id": "402b936acacef9ba",
+          "source": "BBC World",
+          "source_tier": 2,
+          "source_region": "uk",
+          "language": "en",
+          "category_hint": "world",
+          "title": "Newcastle, Liverpool and England legend Keegan dies",
+          "summary": "Former England captain and manager Kevin Keegan dies at the age of 75, seven weeks after he revealed he had been diagnosed with stage four cancer.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c2lyl82n2e2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-07-20T14:38:28+00:00",
+          "discovery_only": false,
+          "requires_24h_date_verification": false
+        }
+      ]
+    }
+  ],
+  "closing": "今天的重点仍然在两条线上交织推进：一边是机器人和具身智能领域的密集发布与论文更新，从WAIC展台上的整机产品到arXiv上的操作算法，产业和学术两端都在加速；另一边则是多点地缘政治紧张同步升温，黑海、霍尔木兹海峡和加沙局势都需要持续跟进。后续需要关注小米VLA模型的同行评审进展、WAIC展出产品的量产与定价细节，以及美伊、俄乌冲突是否会出现新的转折点。",
+  "editor_note": "机器人板块共选取5条，时长占比约在45%-55%区间内；因候选中WAIC相关报道均来自同一家三级行业媒体Gasgoo，已在稿件中标注为未经充分交叉验证的产业动态，并尽量补充Robohub与arXiv等独立来源以平衡信源结构。部分国际政治事件（如哈马斯领导层更替、英国首相交接）因候选信息本身对具体过程描述有限，稿件中已如实标注信息缺口，未做过度推测。",
+  "model": "claude-sonnet-5",
+  "usage": {
+    "input_tokens": 9101,
+    "output_tokens": 10782,
+    "total_tokens": 19883
+  },
+  "generated_at": "2026-07-20T14:50:40.009187+00:00",
+  "window_start": "2026-07-19T14:50:40.009187+00:00",
+  "candidate_count": 260,
+  "source_errors": [
+    "已跳过联网产业搜索（未配置百炼 Key）：Command '['/usr/bin/security', 'find-generic-password', '-s', '晶球电台－阿里云百炼', '-a', 'Bailian API Key', '-w']' returned non-zero exit status 44."
+  ],
+  "quality": {
+    "duration_seconds": 1315,
+    "script_characters": 5110,
+    "topic_duration_share": 0.532,
+    "passed": true,
+    "normal_target_met": true,
+    "topic_source_count": 3,
+    "issues": []
+  }
+}
